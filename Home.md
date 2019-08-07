@@ -14,3 +14,8 @@ For installing latest release and for other systems, follow the <a href="https:/
 Install docker compose
 
 <p>Follow installation guide on <a href="https://docs.docker.com/compose/install/" rel="nofollow">docker-compose site</a> to get updated version.</p>
+<pre><code>sudo curl -L https://github.com/docker/compose/releases/download/1.23.2/docker-compose-`uname -s`-`uname -m` -o /usr/local/bin/docker-compose
+</code></pre>
+<pre><code>sudo chmod +x /usr/local/bin/docker-compose
+
+</code></pre>
