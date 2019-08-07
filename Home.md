@@ -201,3 +201,74 @@ $ docker-compose up
 <li>
 <a href="http://app.pagevamp.pv" rel="nofollow">app.pagevamp.pv</a> should show preview</li>
 </ol>
+<p>And also the the credentials. which for most users is the same, but just to let everyone know.</p>
+<h4>
+<a id="user-content-mysql" class="anchor" href="#mysql" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Mysql:</h4>
+<ul>
+<li>host: mysql</li>
+<li>database: pagevamp</li>
+<li>port : 3306</li>
+<li>username : root</li>
+<li>password : root</li>
+</ul>
+<h4>
+<a id="user-content-mongo" class="anchor" href="#mongo" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Mongo:</h4>
+<ul>
+<li>host: mongo</li>
+<li>database: pagevamp</li>
+<li>username :</li>
+<li>password :</li>
+<li>post : 27017</li>
+</ul>
+<h4>
+<a id="user-content-redis" class="anchor" href="#redis" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Redis:</h4>
+<ul>
+<li>host : redis</li>
+<li>port: 6379</li>
+<li>username :</li>
+<li>password :</li>
+</ul>
+<h1>
+<a id="user-content-note" class="anchor" href="#note" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Note</h1>
+<ul>
+<li>dbimport might not work due to zsh so use <code>docker exec -i mysql mysql -uroot -proot pagevamp &lt; /path/to/file.sql</code> to import the sql file</li>
+<li>to run composer commands for e.g <code>sudo docker exec -i 'api.pagevamp.dev' composer install</code>
+</li>
+<li>to run artisan commands for e.g <code>sudo docker exec -i 'api.pagevamp.dev' php artisan font:add-font-key</code>
+</li>
+<li>Adding multiple Domains/Virtual host on docker-compose.yml
+eg: <code>VIRTUAL_HOST=pagevamp.dev,pmbcreates.dev</code>
+</li>
+</ul>
+<h1>
+<a id="user-content-probable-issue" class="anchor" href="#probable-issue" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Probable Issue</h1>
+<ul>
+<li>You might get permission issue to create static html files. Solve this using:
+<code>docker exec -i build.pagevamp.dev chown -R www-data:www-data public/sites</code>
+</li>
+</ul>
+<h3>
+<a id="user-content-viewing-logs-of-container" class="anchor" href="#viewing-logs-of-container" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Viewing logs of container</h3>
+<p>Suppose you want to view nginx error log of <code>app.pagevamp.pv</code>, enter command:</p>
+<pre><code>docker exec -i app.pagevamp.pv tail /var/log/nginx/error.log
+</code></pre>
+<p>To watch the log,</p>
+<pre><code>docker exec -i app.pagevamp.pv tail -f /var/log/nginx/error.log
+</code></pre>
+<h1>
+<a id="user-content-migrate-from-dev-to-pv--for-those-who-followed-the-old-instructions" class="anchor" href="#migrate-from-dev-to-pv--for-those-who-followed-the-old-instructions" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Migrate from .dev to .pv ( for those who followed the old instructions)</h1>
+<ul>
+<li>Pull staging branch of all repos</li>
+<li>Stop and remove existing containers:
+<code>docker stop api.pagevamp.dev &amp;&amp; docker rm -v api.pagevamp.dev</code>
+</li>
+</ul>
+<p><code>docker stop pagevamp.dev &amp;&amp; docker rm -v pagevamp.dev</code></p>
+<p><code>docker stop app.pagevamp.dev &amp;&amp; docker rm -v app.pagevamp.dev</code></p>
+<p><code>docker stop build.pagevamp.dev &amp;&amp; docker rm -v build.pagevamp.dev</code></p>
+<p><code>docker stop pvcache.dev &amp;&amp; docker rm -v pvcache.dev</code></p>
+<ul>
+<li>Then start individual container from root folder of each application: <code>docker-compose up -d</code>
+</li>
+<li>Update <code>/etc/hosts</code> file with all the new urls</li>
+</ul>
