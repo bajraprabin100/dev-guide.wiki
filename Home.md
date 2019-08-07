@@ -10,3 +10,7 @@ Things to consider:
 
 Install docker
 For installing latest release and for other systems, follow the <a href="https://docs.docker.com/install/linux/docker-ce/ubuntu/">installation guide</a>
+
+Install docker compose
+
+<p>Follow installation guide on <a href="https://docs.docker.com/compose/install/" rel="nofollow">docker-compose site</a> to get updated version.</p>
